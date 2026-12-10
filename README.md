@@ -1,5 +1,5 @@
 ### Hi there 👋I'm Biggdoqq!
-🎓 I'm a first year Computer software engineering student at BELTEI (BELTEI University of Phnom Penh). <br />
+🎓 I'm a Computer software engineering student at BELTEI (BELTEI University of Phnom Penh). <br />
 🧑‍🏫 Former Frontend Development.<br />
 💼 Previously a Frontend Developer at AsurRaa.<br />
 🌐 Also working as an online frontend developer instructor.<br />
